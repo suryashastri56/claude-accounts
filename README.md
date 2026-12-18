@@ -1,4 +1,4 @@
-# Claude Accounts
+# Claude Account Manager
 
 A small Windows app for people who use **more than one Claude account with Claude Code**.
 
@@ -6,12 +6,14 @@ It shows every account's **5-hour and weekly usage** and when each limit resets.
 
 ## Download
 
-Go to **[Releases](../../releases/latest)** and download **`Claude-Accounts.exe`**.
+Go to **[Releases](../../releases/latest)** and download **`Claude-Account-Manager.exe`**.
 
 - Your browser may say *"This file isn't commonly downloaded"*. Choose **Keep**.
 - Windows may show *"Windows protected your PC"*, because the app is not code-signed. Click **More info**, then **Run anyway**.
 
-On first start the app installs itself to `%LOCALAPPDATA%\Programs\Claude Accounts` and adds Desktop and Start Menu shortcuts.
+On first start the app installs itself to `%LOCALAPPDATA%\Programs\Claude Account Manager` and adds Desktop and Start Menu shortcuts.
+
+Updating from **Claude Accounts** (v1.1 or older): just run the new exe. It closes and removes the old app and its shortcuts; your saved accounts and settings stay as they are.
 
 ## First-time setup
 
