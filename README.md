@@ -25,7 +25,7 @@ On first start the app installs itself to `%LOCALAPPDATA%\Programs\Claude Accoun
 
 | What | How |
 |---|---|
-| Switch account | Press **Connect** on a card. The app closes Claude Code, switches the login and reopens Claude Code in the same folder, continuing your last conversation (`claude --continue`). |
+| Switch account | Press **Connect** on a card. The app closes Claude Code, switches the login and reopens Claude Code in a new tab of the same terminal window, in the same folder. It continues your last conversation (`claude --continue`) and picks the interrupted task back up by itself. |
 | See limits | Each card shows 5-hour and weekly usage with reset times. It updates every 5 minutes and includes claude.ai and phone usage. |
 | Auto-switch | Tick **Auto-switch when limited**. When the account in use hits its limit, the app moves Claude Code to a free account by itself. |
 | Best account | The blue line at the top suggests which account to use now. |
